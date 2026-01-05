@@ -1,4 +1,4 @@
-# FLUX Modular WF
+# FLUX Modular WF (discontinued)
 
 The Flux Modular WF is a ComfyUI workflow that works like a "Swiss army knife" and is based on FLUX Dev.1 model by Black Forest Labs.
 ![Flux Modular WF](https://www.tenofas.ai/wp-content/uploads/2025/07/workflow.png)
